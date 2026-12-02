@@ -3,10 +3,10 @@
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
-Release:	1
+Release:	2
 Summary:	LuaTeX with just-in-time (jit) compiler, with and without HarfBuzz
 Group:		Publishing
-URL:		https://www.ctan.org/pkg/luajittex
+URL:		https://tug.org/texlive/
 License:	LPPL
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/luajittex.r%{tl_revision}.tar.xz
 Source1:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/luajittex.doc.r%{tl_revision}.tar.xz
